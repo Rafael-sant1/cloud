@@ -1,0 +1,229 @@
+/* ── Companies Page ── */
+
+.companies-layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 34px;
+}
+
+/* ── Shared panel box ── */
+.panel-box {
+  padding: 28px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(0, 213, 255, 0.18);
+}
+
+.panel-box h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 22px;
+}
+
+/* ── Form ── */
+.companies-form label {
+  display: block;
+  font-size: 12px;
+  color: #9fb6c9;
+  margin-bottom: 6px;
+  margin-top: 14px;
+}
+
+.companies-form label:first-of-type {
+  margin-top: 0;
+}
+
+.companies-form input,
+.companies-form select,
+.companies-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.companies-form select option {
+  background: #05070d;
+  color: white;
+}
+
+.companies-form input::placeholder,
+.companies-form textarea::placeholder {
+  color: rgba(159, 182, 201, 0.5);
+}
+
+.companies-form input:focus,
+.companies-form select:focus,
+.companies-form textarea:focus {
+  border-color: rgba(0, 213, 255, 0.5);
+}
+
+.companies-form textarea {
+  resize: none;
+  height: 72px;
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: #00d5ff;
+  color: #00101f;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-submit:hover {
+  opacity: 0.85;
+}
+
+.form-success {
+  font-size: 12px;
+  color: #00d5ff;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* ── List panel ── */
+.count-badge {
+  font-size: 12px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  background: rgba(0, 213, 255, 0.12);
+  border: 1px solid rgba(0, 213, 255, 0.18);
+  color: #00d5ff;
+  font-weight: 400;
+  margin-left: 10px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  margin-bottom: 18px;
+  transition: border-color 0.2s;
+}
+
+.search-input::placeholder {
+  color: rgba(159, 182, 201, 0.5);
+}
+
+.search-input:focus {
+  border-color: rgba(0, 213, 255, 0.5);
+}
+
+/* ── Table ── */
+.companies-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.companies-table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(159, 182, 201, 0.6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.companies-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  vertical-align: middle;
+  color: white;
+}
+
+.companies-table tr:last-child td {
+  border-bottom: none;
+}
+
+.companies-table tr:hover td {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.company-name {
+  font-weight: 500;
+  color: white;
+}
+
+.company-cnpj {
+  font-size: 11px;
+  color: #9fb6c9;
+  display: block;
+  margin-top: 2px;
+}
+
+.seg-cell {
+  color: #9fb6c9;
+  font-size: 12px;
+}
+
+.readings-cell {
+  color: #00d5ff;
+  font-weight: 600;
+}
+
+.empty-row {
+  text-align: center;
+  padding: 2.5rem;
+  color: #9fb6c9;
+}
+
+/* ── Row action buttons ── */
+.actions-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+  color: #9fb6c9;
+  display: flex;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.icon-btn:hover {
+  background: rgba(0, 213, 255, 0.12);
+  border-color: rgba(0, 213, 255, 0.4);
+  color: #00d5ff;
+}
+
+.icon-btn.danger {
+  border-color: rgba(255, 80, 80, 0.2);
+  color: rgba(255, 100, 100, 0.7);
+}
+
+.icon-btn.danger:hover {
+  background: rgba(255, 80, 80, 0.1);
+  border-color: rgba(255, 80, 80, 0.5);
+  color: #ff5050;
+}
